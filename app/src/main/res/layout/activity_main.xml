@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E53935"
+    android:gravity="center">
+
+    <!-- CEB Logo ImageView -->
+    <ImageView
+        android:id="@+id/imageViewLogo"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ceb_logo"
+        android:layout_marginBottom="50dp"
+        android:scaleType="fitCenter" />
+
+    <!-- Let's Start Button -->
+    <Button
+        android:id="@+id/btnOpenCalculator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's Start"
+        android:backgroundTint="#FFEA00"
+        android:textColor="#581929"
+        android:textSize="24sp"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp" />
+
+</LinearLayout>
